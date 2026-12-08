@@ -12,7 +12,7 @@ cask "dgrid" do
   app "DGrid.app"
 
   postflight_steps do
-    run "/usr/bin/xattr", args: ["-cr", "DGrid.app"], base: :appdir
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/DGrid.app"]
   end
 
   zap trash: [
