@@ -1,6 +1,6 @@
 cask "dgrid" do
-  version "1.6.0"
-  sha256 "408c44793ad363fd23ed5385654b7bd93aa43543b780a23d7037415578d14088"
+  version "1.8.0"
+  sha256 "bffb9051b38ba5f54b8e042ad57f97553ce1e16ebbe13ad0f895dad1583692bb"
 
   url "https://github.com/sschlesier/dgrid/releases/download/v#{version}/DGrid_#{version}_aarch64.dmg"
   name "DGrid"
