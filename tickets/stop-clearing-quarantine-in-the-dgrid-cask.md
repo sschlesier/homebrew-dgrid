@@ -36,3 +36,4 @@ non-prerelease release and leaves the rest of the file alone.
 - 2026-12-15: Started on branch stop-clearing-quarantine-in-the-dgrid-cask
 - 2026-12-15: Implemented on branch stop-clearing-quarantine-cask (spx start logged stop-clearing-quarantine-in-the-dgrid-cask; worktree name differs). v1.9.0 DMG checked locally: spctl source=Notarized Developer ID, stapler valid, sha matches cask. brew style clean. brew audit by name and reinstall check the installed tap copy, not the branch, so they run after merge.
 - 2026-12-15: Status: in-review
+- 2026-12-15: Review round 1 dismissed: tickets/ copy of the spec is placed by spx place as part of pr-review (not an untraced change); suggested caveats note is outside the spec; aarch64-only DMG and release-workflow signing guard are pre-existing and out of scope.
