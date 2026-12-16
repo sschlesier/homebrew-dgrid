@@ -11,10 +11,6 @@ cask "dgrid" do
 
   app "DGrid.app"
 
-  postflight_steps do
-    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/DGrid.app"]
-  end
-
   zap trash: [
     "~/.dgrid",
     "~/Library/Preferences/com.dgrid.app.plist",
