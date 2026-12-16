@@ -6,7 +6,7 @@ priority: 3
 depends-on: [dgrid/sign-and-notarize-the-macos-release]
 parent:
 approved: "Scott Schlesier, 2026-12-14: Remove the quarantine stripping from the cask once a signed release exists. Cold read: not run"
-status: in-review
+status: done
 ---
 
 Homebrew users of DGrid get the normal macOS Gatekeeper check instead of having the
@@ -37,3 +37,4 @@ non-prerelease release and leaves the rest of the file alone.
 - 2026-12-15: Implemented on branch stop-clearing-quarantine-cask (spx start logged stop-clearing-quarantine-in-the-dgrid-cask; worktree name differs). v1.9.0 DMG checked locally: spctl source=Notarized Developer ID, stapler valid, sha matches cask. brew style clean. brew audit by name and reinstall check the installed tap copy, not the branch, so they run after merge.
 - 2026-12-15: Status: in-review
 - 2026-12-15: Review round 1 dismissed: tickets/ copy of the spec is placed by spx place as part of pr-review (not an untraced change); suggested caveats note is outside the spec; aarch64-only DMG and release-workflow signing guard are pre-existing and out of scope.
+- 2026-12-15: Status: done: Reviewed round 1: criteria 1-2 verified; criterion 3 (reinstall check) accepted as verifiable only after merge
